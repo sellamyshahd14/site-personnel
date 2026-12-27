@@ -1,0 +1,910 @@
+/* ==========================================================================
+   Feuille de style principale - Site personnel de Shahd Sellamy
+   Structure : Palette éditoriale claire, typographie lisible, mise en page
+   responsive (Flexbox / Grid) et balises sémantiques HTML5.
+   ========================================================================== */
+
+:root {
+    --bg-page: #f6f4ef;
+    --bg-surface: #ffffff;
+    --bg-soft: #eef3f6;
+    --bg-warm: #fdf7f2;
+    --ink-primary: #1e2a38;
+    --ink-secondary: #4a5568;
+    --ink-muted: #6b7280;
+    --accent-blue: #1b4965;
+    --accent-blue-dark: #123347;
+    --accent-warm: #b85d3b;
+    --border-light: #e2ddd3;
+    --border-strong: #c8c0b2;
+    --ok-bg: #edf7f1;
+    --ok-border: #2e7d52;
+    --err-bg: #fdf0ee;
+    --err-border: #c0392b;
+    --font-serif: Georgia, "Times New Roman", serif;
+    --font-sans: "Segoe UI", Calibri, "Helvetica Neue", Arial, sans-serif;
+    --font-mono: Consolas, "Courier New", monospace;
+    --radius: 6px;
+    --max-width: 1080px;
+}
+
+/* Réinitialisation de base */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--ink-primary);
+    background-color: var(--bg-page);
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: var(--accent-blue);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+a:hover {
+    color: var(--accent-warm);
+}
+
+/* Lien d'évitement pour l'accessibilité */
+.evitement {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--accent-blue);
+    color: #ffffff;
+    padding: 8px 14px;
+    z-index: 1000;
+}
+
+.evitement:focus {
+    left: 12px;
+    top: 12px;
+}
+
+/* ==========================================================================
+   En-tête et Navigation
+   ========================================================================== */
+.entete {
+    background-color: var(--bg-surface);
+    border-bottom: 3px solid var(--accent-blue);
+    box-shadow: 0 2px 8px rgba(30, 42, 56, 0.05);
+}
+
+.bandeau {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 18px 24px 12px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+}
+
+.identite {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    color: inherit;
+    min-width: 0;
+    max-width: 100%;
+    flex: 1 1 220px;
+}
+
+.intitule {
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+.accueil > *,
+.colonnes > *,
+.trio > * {
+    min-width: 0;
+}
+
+.initiales {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background-color: var(--accent-blue);
+    color: #ffffff;
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 1px;
+    border: 2px solid var(--accent-warm);
+    flex-shrink: 0;
+}
+
+.intitule h1,
+.nom {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 1.45rem;
+    font-weight: bold;
+    color: var(--ink-primary);
+    line-height: 1.2;
+}
+
+.metier {
+    margin: 2px 0 0;
+    font-size: 0.88rem;
+    color: var(--ink-secondary);
+}
+
+.menu {
+    display: none;
+    background-color: var(--bg-page);
+    border: 1px solid var(--border-strong);
+    color: var(--ink-primary);
+    padding: 7px 13px;
+    border-radius: var(--radius);
+    font-family: var(--font-sans);
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.navigation {
+    background-color: var(--accent-blue);
+}
+
+.liens {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 16px;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+}
+
+.liens a {
+    display: block;
+    padding: 10px 12px;
+    color: #eef3f6;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border-bottom: 3px solid transparent;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.liens a:hover {
+    background-color: var(--accent-blue-dark);
+    color: #ffffff;
+}
+
+.liens a.actif {
+    background-color: var(--accent-blue-dark);
+    border-bottom-color: var(--accent-warm);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   Conteneur principal et Titres de page
+   ========================================================================== */
+.contenu {
+    max-width: var(--max-width);
+    margin: 28px auto 48px;
+    padding: 0 24px;
+}
+
+.intro {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-light);
+    border-left: 5px solid var(--accent-warm);
+    border-radius: var(--radius);
+    padding: 22px 26px;
+    margin-bottom: 26px;
+}
+
+.intro h1 {
+    margin: 0 0 8px;
+    font-family: var(--font-serif);
+    font-size: 1.85rem;
+    color: var(--accent-blue);
+    line-height: 1.25;
+}
+
+.intro p {
+    margin: 0;
+    color: var(--ink-secondary);
+    max-width: 72ch;
+}
+
+h2 {
+    font-family: var(--font-serif);
+    font-size: 1.38rem;
+    color: var(--accent-blue);
+    margin: 0 0 14px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+h3 {
+    font-family: var(--font-serif);
+    font-size: 1.12rem;
+    color: var(--ink-primary);
+    margin: 0 0 8px;
+}
+
+p {
+    margin: 0 0 12px;
+}
+
+/* Cartes et sections génériques */
+.carte {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius);
+    padding: 22px 24px;
+    margin-bottom: 22px;
+}
+
+.encadre {
+    background-color: var(--bg-warm);
+    border: 1px solid #ead8ca;
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    margin-bottom: 22px;
+}
+
+.etiquette {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    padding: 2px 8px;
+    border-radius: 4px;
+    background-color: var(--bg-soft);
+    color: var(--accent-blue);
+    border: 1px solid #d4e0e8;
+}
+
+.accent {
+    background-color: var(--bg-warm);
+    color: var(--accent-warm);
+    border-color: #e5c9b8;
+}
+
+mark {
+    background-color: #f8e5c8;
+    color: var(--ink-primary);
+    padding: 1px 4px;
+    border-radius: 3px;
+}
+
+/* ==========================================================================
+   Grilles éditoriales (Accueil, 2 colonnes, Galerie)
+   ========================================================================== */
+.accueil {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.colonnes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    align-items: start;
+}
+
+.trio {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+/* Figures et Légendes */
+figure {
+    margin: 0;
+}
+
+.photo {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius);
+    padding: 10px;
+}
+
+.photo img {
+    width: 100%;
+    border-radius: 3px;
+    object-fit: cover;
+}
+
+.photo figcaption {
+    margin-top: 9px;
+    font-size: 0.86rem;
+    color: var(--ink-secondary);
+    font-style: italic;
+    line-height: 1.45;
+}
+
+.photo img.cadree {
+    max-height: 320px;
+    width: auto;
+    max-width: 100%;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+.photo img.vignette {
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+}
+
+.photo img.campus {
+    height: 240px;
+    object-fit: cover;
+    object-position: center 35%;
+}
+
+.photo img.peinture {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.duo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.pseudo {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: normal;
+    opacity: 0.85;
+}
+
+/* Encadré aside de l'accueil */
+.lateral {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius);
+    padding: 18px;
+}
+
+.coordonnees {
+    list-style: none;
+    padding: 0;
+    margin: 14px 0;
+}
+
+.coordonnees li {
+    padding: 7px 0;
+    border-bottom: 1px dashed var(--border-light);
+    font-size: 0.94rem;
+}
+
+.coordonnees li:last-child {
+    border-bottom: none;
+}
+
+/* Liens réseaux sociaux */
+.reseaux {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.reseau {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 12px;
+    background-color: var(--bg-soft);
+    border: 1px solid #d0dde6;
+    border-radius: var(--radius);
+    color: var(--accent-blue);
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.reseau:hover {
+    background-color: var(--accent-blue);
+    border-color: var(--accent-blue);
+    color: #ffffff;
+}
+
+.reseau svg {
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+}
+
+/* Boutons d'action */
+.bouton {
+    display: inline-block;
+    padding: 9px 18px;
+    background-color: var(--accent-blue);
+    color: #ffffff;
+    border: 1px solid var(--accent-blue);
+    border-radius: var(--radius);
+    text-decoration: none;
+    font-family: var(--font-sans);
+    font-size: 0.94rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.bouton:hover {
+    background-color: var(--accent-blue-dark);
+    color: #ffffff;
+}
+
+.secondaire {
+    background-color: transparent;
+    color: var(--accent-blue);
+    border: 1px solid var(--accent-blue);
+}
+
+.secondaire:hover {
+    background-color: var(--bg-soft);
+    color: var(--accent-blue-dark);
+}
+
+.accentue {
+    background-color: var(--accent-warm);
+    border-color: var(--accent-warm);
+}
+
+.accentue:hover {
+    background-color: #9b4b2e;
+}
+
+/* Accordéon natif <details> / <summary> */
+details {
+    background-color: var(--bg-soft);
+    border: 1px solid #d4e0e8;
+    border-radius: var(--radius);
+    padding: 12px 16px;
+    margin-top: 14px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--accent-blue);
+}
+
+details[open] summary {
+    margin-bottom: 8px;
+}
+
+/* ==========================================================================
+   Frise chronologique (Parcours académique)
+   ========================================================================== */
+.frise {
+    list-style: none;
+    padding: 0 0 0 22px;
+    margin: 10px 0 0;
+    border-left: 2px solid var(--accent-blue);
+}
+
+.etape {
+    position: relative;
+    padding: 0 0 22px 18px;
+}
+
+.etape:last-child {
+    padding-bottom: 4px;
+}
+
+.etape::before {
+    content: "";
+    position: absolute;
+    left: -29px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--accent-warm);
+    border: 2px solid var(--bg-surface);
+    box-shadow: 0 0 0 2px var(--accent-blue);
+}
+
+.date {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    color: var(--accent-warm);
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+/* ==========================================================================
+   Listes structurées & Définition (<dl>)
+   ========================================================================== */
+.liste {
+    padding-left: 20px;
+    margin: 8px 0 12px;
+}
+
+.liste li {
+    margin-bottom: 6px;
+}
+
+.fiche {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 8px 14px;
+    margin: 12px 0 16px;
+    padding: 14px 16px;
+    background-color: var(--bg-page);
+    border-radius: var(--radius);
+    border: 1px solid var(--border-light);
+}
+
+.fiche dt {
+    font-weight: 600;
+    color: var(--accent-blue);
+}
+
+.fiche dd {
+    margin: 0;
+}
+
+.mots {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+.mots li {
+    background-color: var(--bg-soft);
+    border: 1px solid #d2dfe8;
+    color: var(--ink-primary);
+    padding: 4px 11px;
+    border-radius: 16px;
+    font-size: 0.88rem;
+}
+
+/* ==========================================================================
+   Tableaux
+   ========================================================================== */
+.tableau {
+    overflow-x: auto;
+    margin: 12px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.94rem;
+    background-color: var(--bg-surface);
+}
+
+caption {
+    text-align: left;
+    font-weight: 600;
+    color: var(--ink-secondary);
+    margin-bottom: 8px;
+    font-size: 0.92rem;
+}
+
+th,
+td {
+    padding: 10px 12px;
+    border: 1px solid var(--border-light);
+    text-align: left;
+    vertical-align: top;
+}
+
+thead th {
+    background-color: var(--accent-blue);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #faf9f6;
+}
+
+tfoot td {
+    background-color: var(--bg-soft);
+    font-weight: 600;
+}
+
+.centre {
+    text-align: center;
+}
+
+/* ==========================================================================
+   Citation & Témoignage (IIT)
+   ========================================================================== */
+blockquote.citation {
+    margin: 18px 0;
+    padding: 16px 20px;
+    background-color: var(--bg-warm);
+    border-left: 4px solid var(--accent-warm);
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1.05rem;
+    color: var(--ink-primary);
+}
+
+blockquote.citation cite {
+    display: block;
+    margin-top: 8px;
+    font-style: normal;
+    font-family: var(--font-sans);
+    font-size: 0.86rem;
+    color: var(--ink-secondary);
+}
+
+/* ==========================================================================
+   Formulaires (Contact & Quizz)
+   ========================================================================== */
+.groupe {
+    margin-bottom: 16px;
+}
+
+.groupe label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: var(--ink-primary);
+}
+
+.champ {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius);
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    background-color: #ffffff;
+    color: var(--ink-primary);
+}
+
+.champ:focus {
+    outline: 2px solid var(--accent-blue);
+    border-color: var(--accent-blue);
+}
+
+textarea.champ {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.message {
+    margin-top: 16px;
+    padding: 14px 18px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border-light);
+    display: none;
+}
+
+.message.visible {
+    display: block;
+}
+
+.message.succes {
+    background-color: var(--ok-bg);
+    border-color: var(--ok-border);
+    color: #1c4d32;
+}
+
+.message.erreur {
+    background-color: var(--err-bg);
+    border-color: var(--err-border);
+    color: #8b261d;
+}
+
+/* Quizz */
+.question {
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    margin-bottom: 18px;
+    background-color: var(--bg-surface);
+}
+
+.question.juste {
+    border-color: var(--ok-border);
+    background-color: var(--ok-bg);
+}
+
+.question.faux {
+    border-color: var(--err-border);
+    background-color: var(--err-bg);
+}
+
+.question.manquant {
+    border-color: var(--accent-warm);
+    background-color: var(--bg-warm);
+}
+
+.question legend {
+    font-weight: 700;
+    color: var(--accent-blue);
+    padding: 0 6px;
+}
+
+.choix {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+}
+
+.choix li {
+    margin-bottom: 7px;
+}
+
+.choix label {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    cursor: pointer;
+    padding: 4px 6px;
+    border-radius: 4px;
+}
+
+.choix label:hover {
+    background-color: rgba(27, 73, 101, 0.06);
+}
+
+.choix input[type="radio"] {
+    margin-top: 4px;
+    accent-color: var(--accent-blue);
+}
+
+.bilan {
+    background-color: var(--bg-surface);
+    border: 2px solid var(--accent-blue);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    margin-top: 22px;
+}
+
+.note {
+    font-family: var(--font-serif);
+    font-size: 1.65rem;
+    font-weight: bold;
+    color: var(--accent-blue);
+    margin: 4px 0 8px;
+}
+
+.correction {
+    padding-left: 20px;
+    margin: 14px 0 0;
+}
+
+.correction li {
+    margin-bottom: 10px;
+}
+
+/* Vidéo locale */
+.video-box {
+    background-color: #16202a;
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--border-strong);
+}
+
+.video-box video {
+    width: 100%;
+    max-height: 360px;
+}
+
+/* ==========================================================================
+   Pied de page
+   ========================================================================== */
+.bas {
+    background-color: var(--ink-primary);
+    color: #d6dde5;
+    padding: 22px 24px;
+    font-size: 0.88rem;
+}
+
+.pied {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.bas a {
+    color: #f3c8a8;
+}
+
+/* ==========================================================================
+   Media Queries (Responsive)
+   ========================================================================== */
+@media screen and (max-width: 860px) {
+    .accueil,
+    .colonnes,
+    .trio,
+    .duo {
+        grid-template-columns: 1fr;
+    }
+
+    .fiche {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 720px) {
+    .menu {
+        display: inline-block;
+    }
+
+    .navigation {
+        display: none;
+    }
+
+    .navigation.ouvert {
+        display: block;
+    }
+
+    .liens {
+        flex-direction: column;
+        padding: 6px 12px 12px;
+    }
+
+    .liens a {
+        border-bottom: none;
+        border-left: 3px solid transparent;
+        padding: 9px 12px;
+    }
+
+    .liens a.actif {
+        border-bottom: none;
+        border-left-color: var(--accent-warm);
+    }
+
+    .contenu {
+        padding: 0 16px;
+        margin-top: 20px;
+    }
+}

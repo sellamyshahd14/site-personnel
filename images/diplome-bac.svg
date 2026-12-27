@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-labelledby="title-bac">
+  <title id="title-bac">Diplôme du Baccalauréat Mathématiques - Shahd Sellamy</title>
+  <rect width="640" height="420" fill="#f9fafb"/>
+  <rect x="16" y="16" width="608" height="388" fill="none" stroke="#2b5b84" stroke-width="3"/>
+  <rect x="24" y="24" width="592" height="372" fill="none" stroke="#829ab1" stroke-width="1.2"/>
+  <text x="320" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2.5" fill="#52606d">RÉPUBLIQUE TUNISIENNE • LYCÉE D'EL HENCHA</text>
+  <line x1="160" y1="88" x2="480" y2="88" stroke="#2b5b84" stroke-width="1.5"/>
+  <text x="320" y="136" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#1d3557">BACCALAURÉAT NATIONAL</text>
+  <text x="320" y="168" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#2b5b84">Section : Mathématiques</text>
+  <text x="320" y="216" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#52606d">Attestation de réussite attribuée à</text>
+  <text x="320" y="254" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#102a43">Shahd Sellamy</text>
+  <line x1="190" y1="266" x2="450" y2="266" stroke="#cbd2d9" stroke-width="1"/>
+  <text x="320" y="304" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#52606d">Session Juin 2023 • Parcours 2019 – 2023</text>
+  <g transform="translate(515, 315)">
+    <circle cx="0" cy="0" r="32" fill="#2b5b84" opacity="0.12"/>
+    <circle cx="0" cy="0" r="26" fill="none" stroke="#2b5b84" stroke-width="2"/>
+    <text x="0" y="-2" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="bold" fill="#1d3557">BAC</text>
+    <text x="0" y="12" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#1d3557">MATHS</text>
+  </g>
+</svg>

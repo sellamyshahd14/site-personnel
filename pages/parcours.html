@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parcours Académique — Shahd Sellamy</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <a class="evitement" href="#principal">Aller au contenu principal</a>
+
+    <header class="entete">
+        <div class="bandeau">
+            <a class="identite" href="../index.html">
+                <span class="initiales" aria-hidden="true">SS</span>
+                <div class="intitule">
+                    <span class="nom">Shahd Sellamy</span>
+                    <p class="metier">1ère année Génie Informatique (IIT) &amp; Data / BI Analyst</p>
+                </div>
+            </a>
+            <button id="menu" class="menu" type="button" aria-expanded="false" aria-controls="navigation">
+                Menu
+            </button>
+        </div>
+
+        <nav id="navigation" class="navigation" aria-label="Navigation principale">
+            <ul class="liens">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html" class="actif" aria-current="page">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="manifestations.html">Manifestations</a></li>
+                <li><a href="matieres.html">Matières &amp; TP</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quizz.html">Quizz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="iit.html">Témoignage IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="principal" class="contenu">
+        <section class="intro">
+            <h1>Parcours académique &amp; Diplômes</h1>
+            <p>Un cheminement cohérent des mathématiques vers la Business Intelligence, puis vers le cycle d'ingénieur en Génie Informatique à l'IIT.</p>
+        </section>
+
+        <section class="carte" aria-labelledby="chronologie">
+            <h2 id="chronologie">Chronologie de mes études</h2>
+            <ol class="frise">
+                <li class="etape">
+                    <time class="date" datetime="2026">Depuis septembre 2026 (en cours)</time>
+                    <h3>1ère année Cycle Ingénieur — Génie Informatique (GI)</h3>
+                    <p><strong>Institut International de Technologie (IIT)</strong> — Université Nord Américaine Privée, Sfax.</p>
+                    <p>Approfondissement de l'algorithmique, de la programmation web, des bases de données et des fondements de l'ingénierie logicielle.</p>
+                </li>
+                <li class="etape">
+                    <time class="date" datetime="2023-09">Septembre 2023 – Juin 2026</time>
+                    <h3>Licence en Business Intelligence (Bachelor's Degree in BI)</h3>
+                    <p><strong>International School of Business (ISB)</strong>, Sfax.</p>
+                    <p>Formation axée sur l'analyse de données, le SQL, la modélisation ETL, la conception de tableaux de bord Power BI et l'aide à la décision. Distinction : <em>Student of the Year (2025)</em>.</p>
+                </li>
+                <li class="etape">
+                    <time class="date" datetime="2019-09">Septembre 2019 – Juin 2023</time>
+                    <h3>Baccalauréat — Section Mathématiques</h3>
+                    <p><strong>Lycée d'El Hencha</strong>, Sfax.</p>
+                    <p>Acquisition d'une base solide en raisonnement logique, probabilités, statistiques et analyse mathématique.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section aria-labelledby="diplomes">
+            <h2 id="diplomes">Diplômes obtenus</h2>
+            <div class="colonnes">
+                <figure class="photo">
+                    <img class="cadree" src="../images/licence.webp" alt="Diplôme de Licence en Business Intelligence — International School of Business (2023–2026)">
+                    <figcaption>Licence en Business Intelligence — International School of Business (Promotion 2023–2026).</figcaption>
+                </figure>
+
+                <figure class="photo">
+                    <img class="cadree" src="../images/bac.webp" alt="Diplôme du Baccalauréat section Mathématiques — Lycée d'El Hencha (2023)">
+                    <figcaption>Baccalauréat Mathématiques — Lycée d'El Hencha (Session Juin 2023).</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bas">
+        <div class="pied">
+            <p>&copy; <span id="annee">2026</span> Shahd Sellamy — Sfax, Tunisie. Projet Programmation Web I (IIT).</p>
+            <p><a href="contact.html">Contact</a> · <a href="iit.html">Témoignage IIT</a></p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

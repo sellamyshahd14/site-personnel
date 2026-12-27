@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matières &amp; TP / Projets — Shahd Sellamy</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <a class="evitement" href="#principal">Aller au contenu principal</a>
+
+    <header class="entete">
+        <div class="bandeau">
+            <a class="identite" href="../index.html">
+                <span class="initiales" aria-hidden="true">SS</span>
+                <div class="intitule">
+                    <span class="nom">Shahd Sellamy</span>
+                    <p class="metier">1ère année Génie Informatique (IIT) &amp; Data / BI Analyst</p>
+                </div>
+            </a>
+            <button id="menu" class="menu" type="button" aria-expanded="false" aria-controls="navigation">
+                Menu
+            </button>
+        </div>
+
+        <nav id="navigation" class="navigation" aria-label="Navigation principale">
+            <ul class="liens">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="manifestations.html">Manifestations</a></li>
+                <li><a href="matieres.html" class="actif" aria-current="page">Matières &amp; TP</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quizz.html">Quizz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="iit.html">Témoignage IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="principal" class="contenu">
+        <section class="intro">
+            <h1>Matières étudiées, TP &amp; Projets réalisés</h1>
+            <p>Aperçu des modules suivis en 1ère année Génie Informatique à l'IIT et des projets techniques développés en web et en Business Intelligence.</p>
+        </section>
+
+        <section class="carte" aria-labelledby="matieres">
+            <h2 id="matieres">Matières principales étudiées (1ère année GI — IIT)</h2>
+            <div class="tableau">
+                <table>
+                    <caption>Programme des enseignements et compétences associées</caption>
+                    <thead>
+                        <tr>
+                            <th>Matière</th>
+                            <th class="centre">Semestre</th>
+                            <th>Nature</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Programmation Web I</td>
+                            <td class="centre">S1</td>
+                            <td>Cours + TP + Mini-projet</td>
+                        </tr>
+                        <tr>
+                            <td>Algorithmique &amp; Programmation</td>
+                            <td class="centre">S1</td>
+                            <td>Cours + TD + TP</td>
+                        </tr>
+                        <tr>
+                            <td>Bases de Données &amp; SGBD</td>
+                            <td class="centre">S1 / S2</td>
+                            <td>Cours + TP</td>
+                        </tr>
+                        <tr>
+                            <td>Architecture des Ordinateurs</td>
+                            <td class="centre">S1</td>
+                            <td>Cours + TD</td>
+                        </tr>
+                        <tr>
+                            <td>Systèmes d'Exploitation</td>
+                            <td class="centre">S1 / S2</td>
+                            <td>Cours + TP</td>
+                        </tr>
+                        <tr>
+                            <td>Mathématiques pour l'Ingénieur</td>
+                            <td class="centre">S1</td>
+                            <td>Cours + TD</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section aria-labelledby="projets">
+            <h2 id="projets">Projets &amp; Réalisations marquantes</h2>
+            <div class="colonnes">
+                <article class="carte">
+                    <span class="etiquette">Web &amp; Application</span>
+                    <h3>Application Web de Gestion des Tâches</h3>
+                    <p>
+                        Conception d'une application permettant de créer, filtrer et suivre l'avancement de tâches quotidiennes avec une interface épurée et intuitive (HTML, CSS, JavaScript et persistance des données).
+                    </p>
+                    <ul class="liste">
+                        <li>Ajout, modification et changement de statut des tâches.</li>
+                        <li>Organisation par priorité et date d'échéance.</li>
+                    </ul>
+                </article>
+
+                <article class="carte">
+                    <span class="etiquette accent">SQL + Power BI</span>
+                    <h3>Tableau de Bord de Performance des Ventes</h3>
+                    <p>
+                        Projet complet de Business Intelligence reliant une base de données SQL structurée à un rapport Power BI interactif destiné au suivi commercial.
+                    </p>
+                    <ul class="liste">
+                        <li>Nettoyage et requêtage SQL pour préparer les tables de faits et dimensions.</li>
+                        <li>Suivi du chiffre d'affaires, marges, tendances mensuelles et segments clients.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bas">
+        <div class="pied">
+            <p>&copy; <span id="annee">2026</span> Shahd Sellamy — Sfax, Tunisie. Projet Programmation Web I (IIT).</p>
+            <p><a href="contact.html">Contact</a> · <a href="iit.html">Témoignage IIT</a></p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
