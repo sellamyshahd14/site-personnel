@@ -24,7 +24,6 @@ site-personnel/
     ├── stages.html             # Stage REGIM-Lab et expériences
     ├── manifestations.html     # BI Club, Fintech Hackathon 2025 et distinctions
     ├── projets.html            # Projets réalisés (Web et Business Intelligence)
-    ├── passions.html           # Passions et qualités humaines
     ├── quizz.html              # Quizz interactif (12 questions Web / SQL / BI)
     ├── contact.html            # Formulaire de contact e-mail
     └── iit.html                # Témoignage sur l'IIT
