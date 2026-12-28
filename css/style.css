@@ -11,7 +11,6 @@
     --bg-warm: #fdf7f2;
     --ink-primary: #1e2a38;
     --ink-secondary: #4a5568;
-    --ink-muted: #6b7280;
     --accent-blue: #1b4965;
     --accent-blue-dark: #123347;
     --accent-warm: #b85d3b;
@@ -49,8 +48,7 @@ body {
     background-color: var(--bg-page);
 }
 
-img,
-video {
+img {
     max-width: 100%;
     height: auto;
     display: block;
@@ -64,22 +62,6 @@ a {
 
 a:hover {
     color: var(--accent-warm);
-}
-
-/* Lien d'évitement pour l'accessibilité */
-.evitement {
-    position: absolute;
-    left: -9999px;
-    top: 0;
-    background: var(--accent-blue);
-    color: #ffffff;
-    padding: 8px 14px;
-    z-index: 1000;
-}
-
-.evitement:focus {
-    left: 12px;
-    top: 12px;
 }
 
 /* ==========================================================================
@@ -141,7 +123,6 @@ a:hover {
     flex-shrink: 0;
 }
 
-.intitule h1,
 .nom {
     margin: 0;
     font-family: var(--font-serif);
@@ -364,12 +345,6 @@ figure {
     object-position: center 25%;
 }
 
-.photo img.campus {
-    height: 240px;
-    object-fit: cover;
-    object-position: center 35%;
-}
-
 .photo img.peinture {
     aspect-ratio: 1 / 1;
     object-fit: cover;
@@ -478,15 +453,6 @@ figure {
 .secondaire:hover {
     background-color: var(--bg-soft);
     color: var(--accent-blue-dark);
-}
-
-.accentue {
-    background-color: var(--accent-warm);
-    border-color: var(--accent-warm);
-}
-
-.accentue:hover {
-    background-color: #9b4b2e;
 }
 
 /* Accordéon natif <details> / <summary> */
@@ -640,38 +606,6 @@ tbody tr:nth-child(even) {
     background-color: #faf9f6;
 }
 
-tfoot td {
-    background-color: var(--bg-soft);
-    font-weight: 600;
-}
-
-.centre {
-    text-align: center;
-}
-
-/* ==========================================================================
-   Citation & Témoignage (IIT)
-   ========================================================================== */
-blockquote.citation {
-    margin: 18px 0;
-    padding: 16px 20px;
-    background-color: var(--bg-warm);
-    border-left: 4px solid var(--accent-warm);
-    font-family: var(--font-serif);
-    font-style: italic;
-    font-size: 1.05rem;
-    color: var(--ink-primary);
-}
-
-blockquote.citation cite {
-    display: block;
-    margin-top: 8px;
-    font-style: normal;
-    font-family: var(--font-sans);
-    font-size: 0.86rem;
-    color: var(--ink-secondary);
-}
-
 /* ==========================================================================
    Formulaires (Contact & Quizz)
    ========================================================================== */
@@ -819,19 +753,6 @@ textarea.champ {
 
 .correction li {
     margin-bottom: 10px;
-}
-
-/* Vidéo locale */
-.video-box {
-    background-color: #16202a;
-    border-radius: var(--radius);
-    overflow: hidden;
-    border: 1px solid var(--border-strong);
-}
-
-.video-box video {
-    width: 100%;
-    max-height: 360px;
 }
 
 /* ==========================================================================

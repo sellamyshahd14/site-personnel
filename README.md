@@ -17,22 +17,22 @@ site-personnel/
 ├── js/
 │   ├── main.js                 # Menu mobile, année dynamique et formulaire de contact
 │   └── quizz.js                # Logique du quizz interactif (12 questions + corrigé)
-├── images/                     # Ressources graphiques (photos, diplômes, peintures)
+├── images/                     # 9 ressources graphiques (photos, diplômes, peintures)
 └── pages/
     ├── parcours.html           # Parcours académique et diplômes
     ├── competences.html        # Compétences informatiques et transversales
     ├── stages.html             # Stage REGIM-Lab et expériences
     ├── manifestations.html     # BI Club, Fintech Hackathon 2025 et distinctions
-    ├── matieres.html           # Matières étudiées (IIT), TP et projets
+    ├── projets.html            # Projets réalisés (Web et Business Intelligence)
     ├── passions.html           # Passions, qualités humaines et galerie de dessins
     ├── quizz.html              # Quizz interactif (12 questions Web / SQL / BI)
     ├── contact.html            # Formulaire de contact e-mail
-    └── iit.html                # Témoignage sur l'IIT et photos du campus
+    └── iit.html                # Témoignage sur l'IIT
 ```
 
 ## Technologies utilisées
 
-- **HTML5 sémantique** (`header`, `nav`, `main`, `section`, `article`, `aside`, `figure`, `figcaption`, `details`, `summary`, `footer`, `table`, `form`, `address`, `time`, `blockquote`)
+- **HTML5 sémantique** (`header`, `nav`, `main`, `section`, `article`, `aside`, `figure`, `figcaption`, `details`, `summary`, `footer`, `table`, `form`, `address`, `time`)
 - **CSS3** (variables CSS, Flexbox, Grid, responsive design)
 - **JavaScript (vanilla)** (navigation mobile, validation de formulaire, quizz interactif avec calcul du score et affichage du corrigé)
 - **Git & GitHub Pages** pour la gestion de versions et l'hébergement
