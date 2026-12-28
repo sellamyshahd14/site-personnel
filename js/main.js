@@ -9,8 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (boutonMenu && navigation) {
         boutonMenu.addEventListener("click", function () {
-            var ouvert = navigation.classList.toggle("ouvert");
-            boutonMenu.setAttribute("aria-expanded", ouvert ? "true" : "false");
+            navigation.classList.toggle("ouvert");
         });
     }
 
@@ -54,18 +53,23 @@ document.addEventListener("DOMContentLoaded", function () {
             var lienMail = "mailto:sellamyshahd@gmail.com?subject=" + objetMail + "&body=" + corpsMail;
 
             retour.className = "message visible succes";
-            retour.innerHTML =
-                "<strong>Message prêt à être envoyé !</strong><br>" +
-                "Merci " + echapperHtml(nom) + ". Votre messagerie par défaut va s'ouvrir. " +
-                "Si rien ne se passe, <a href=\"" + lienMail + "\">cliquez ici pour ouvrir votre client e-mail</a>.";
+            retour.innerHTML = "";
+
+            var titre = document.createElement("strong");
+            titre.textContent = "Message prêt à être envoyé !";
+            retour.appendChild(titre);
+            retour.appendChild(document.createElement("br"));
+            retour.appendChild(document.createTextNode(
+                "Merci " + nom + ". Votre messagerie par défaut va s'ouvrir. Si rien ne se passe, "
+            ));
+
+            var lien = document.createElement("a");
+            lien.href = lienMail;
+            lien.textContent = "cliquez ici pour ouvrir votre client e-mail";
+            retour.appendChild(lien);
+            retour.appendChild(document.createTextNode("."));
 
             window.location.href = lienMail;
         });
     }
 });
-
-function echapperHtml(texte) {
-    var div = document.createElement("div");
-    div.textContent = texte;
-    return div.innerHTML;
-}

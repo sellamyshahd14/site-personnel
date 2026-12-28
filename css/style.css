@@ -101,8 +101,7 @@ a:hover {
 }
 
 .accueil > *,
-.colonnes > *,
-.trio > * {
+.colonnes > * {
     min-width: 0;
 }
 
@@ -298,12 +297,6 @@ mark {
     align-items: start;
 }
 
-.trio {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 18px;
-}
-
 /* Figures et Légendes */
 figure {
     margin: 0;
@@ -343,11 +336,6 @@ figure {
     width: 100%;
     object-fit: cover;
     object-position: center 25%;
-}
-
-.photo img.peinture {
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
 }
 
 .duo {
@@ -785,7 +773,6 @@ textarea.champ {
 @media screen and (max-width: 860px) {
     .accueil,
     .colonnes,
-    .trio,
     .duo {
         grid-template-columns: 1fr;
     }

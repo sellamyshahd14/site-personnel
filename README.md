@@ -17,14 +17,14 @@ site-personnel/
 ├── js/
 │   ├── main.js                 # Menu mobile, année dynamique et formulaire de contact
 │   └── quizz.js                # Logique du quizz interactif (12 questions + corrigé)
-├── images/                     # 9 ressources graphiques (photos, diplômes, peintures)
+├── images/                     # 6 ressources graphiques (photos, diplômes)
 └── pages/
     ├── parcours.html           # Parcours académique et diplômes
     ├── competences.html        # Compétences informatiques et transversales
     ├── stages.html             # Stage REGIM-Lab et expériences
     ├── manifestations.html     # BI Club, Fintech Hackathon 2025 et distinctions
     ├── projets.html            # Projets réalisés (Web et Business Intelligence)
-    ├── passions.html           # Passions, qualités humaines et galerie de dessins
+    ├── passions.html           # Passions et qualités humaines
     ├── quizz.html              # Quizz interactif (12 questions Web / SQL / BI)
     ├── contact.html            # Formulaire de contact e-mail
     └── iit.html                # Témoignage sur l'IIT

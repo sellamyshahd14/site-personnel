@@ -134,14 +134,28 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
             var li = document.createElement("li");
-            var statusTag = isCorrect
-                ? "<span class=\"etiquette\">Correct</span>"
-                : "<span class=\"etiquette accent\">À revoir</span>";
 
-            li.innerHTML =
-                "<strong>Question " + (index + 1) + " :</strong> " + statusTag +
-                " — Réponse attendue : <strong>" + escapeHtmlText(info.label) + "</strong><br>" +
-                "<span>" + escapeHtmlText(info.explanation) + "</span>";
+            var titreQ = document.createElement("strong");
+            titreQ.textContent = "Question " + (index + 1) + " : ";
+            li.appendChild(titreQ);
+
+            var badge = document.createElement("span");
+            badge.className = isCorrect ? "etiquette" : "etiquette accent";
+            badge.textContent = isCorrect ? "Correct" : "À revoir";
+            li.appendChild(badge);
+
+            li.appendChild(document.createTextNode(" — Réponse attendue : "));
+
+            var bonneRep = document.createElement("strong");
+            bonneRep.textContent = info.label;
+            li.appendChild(bonneRep);
+
+            li.appendChild(document.createElement("br"));
+
+            var explication = document.createElement("span");
+            explication.textContent = info.explanation;
+            li.appendChild(explication);
+
             correctionListEl.appendChild(li);
         });
 
@@ -178,9 +192,3 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 });
-
-function escapeHtmlText(str) {
-    var div = document.createElement("div");
-    div.textContent = str;
-    return div.innerHTML;
-}
